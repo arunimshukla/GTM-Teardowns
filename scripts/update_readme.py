@@ -11,6 +11,8 @@ ROOT = Path(__file__).resolve().parents[1]
 CHART = "assets/findings-by-impact.svg"
 # File, display name, and the reader's main takeaway.
 REVIEWS = (
+    ("0.security.md", "0.security",
+     "The public disclosure list leaves the claimed total of merged kernel fixes unverified."),
     ("Camunda.md", "Camunda",
      "Three headline customer results do not match the figures in their sources."),
     ("SquadStack.ai.md", "SquadStack.ai",
