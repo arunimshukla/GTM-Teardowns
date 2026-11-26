@@ -11,22 +11,23 @@ Prepared by [Arunim Shukla](https://www.linkedin.com/in/arunimshukla).
 <!-- review-index:start -->
 | Sr. no. | Review | Key takeaway | Findings | Last checked |
 |:---:|:--|:--|--:|:--|
-| 1 | [SquadStack.ai](./SquadStack.ai.md) | A customer result changes between the case study and the facts file. | 15 | 7 November 2026 |
-| 2 | [Arcanna.ai](./Arcanna.ai.md) | The homepage omits the scope that makes named SOC outcomes useful. | 10 | 7 November 2026 |
-| 3 | [Zaperon](./Zaperon.md) | The reporting guide leaves buyers to verify integrity and retention controls. | 2 | 7 November 2026 |
-| 4 | [Palm Olympia](./Palm-Olympia.md) | Similar-looking enquiry routes and image-only offers obscure the buying terms. | 8 | 7 November 2026 |
-| 5 | [Massive · machine-readable review](./Massive%20GEO.md) | Two public facts files disagree about the same company and its products. | 14 | 11 August 2026 |
-| 6 | [ChainSecurity](./ChainSecurity.md) | The audit PDFs contain proof buyers cannot scan on the website. | 16 | 3 August 2026 |
-| 7 | [Bolt.new](./Bolt.new.md) | The homepage leaves out the technology behind Bolt's cost advantage. | 5 | July 2026 |
-| 8 | [Massive](./Massive.md) | The public FAQ describes a business the company had already left. | 9 | July 2026 |
+| 1 | [Camunda](./Camunda.md) | Three headline customer results do not match the figures in their sources. | 8 | 22 November 2026 |
+| 2 | [SquadStack.ai](./SquadStack.ai.md) | A customer result changes between the case study and the facts file. | 15 | 7 November 2026 |
+| 3 | [Arcanna.ai](./Arcanna.ai.md) | The homepage omits the scope that makes named SOC outcomes useful. | 10 | 7 November 2026 |
+| 4 | [Zaperon](./Zaperon.md) | The reporting guide leaves buyers to verify integrity and retention controls. | 2 | 7 November 2026 |
+| 5 | [Palm Olympia](./Palm-Olympia.md) | Similar-looking enquiry routes and image-only offers obscure the buying terms. | 8 | 7 November 2026 |
+| 6 | [Massive · machine-readable review](./Massive%20GEO.md) | Two public facts files disagree about the same company and its products. | 14 | 11 August 2026 |
+| 7 | [ChainSecurity](./ChainSecurity.md) | The audit PDFs contain proof buyers cannot scan on the website. | 16 | 3 August 2026 |
+| 8 | [Bolt.new](./Bolt.new.md) | The homepage leaves out the technology behind Bolt's cost advantage. | 5 | July 2026 |
+| 9 | [Massive](./Massive.md) | The public FAQ describes a business the company had already left. | 9 | July 2026 |
 <!-- review-index:end -->
 
 ## At a glance
 
 <!-- chart:start -->
-![Findings by impact. 29 high, 39 medium, 9 low, 2 informational.](./assets/findings-by-impact.svg)
+![Findings by impact. 31 high, 43 medium, 11 low, 2 informational.](./assets/findings-by-impact.svg)
 
-**17 of 29 high-impact findings** have fixes estimated in hours.
+**18 of 31 high-impact findings** have fixes estimated in hours.
 <!-- chart:end -->
 
 ## Start here
@@ -54,7 +55,7 @@ The complete process, impact definitions, limitations, and corrections policy ar
 
 ## Independence and limits
 
-The external reviews are independent and were not commissioned. The standard is to share each review with the company before publication. Advance delivery is unconfirmed for [Arcanna.ai](https://arcanna.ai/), [Palm Olympia](https://palmolympia.com/), [SquadStack.ai](https://www.squadstack.ai/), and [Zaperon](https://www.zaperon.com/). The collection also covers [Bolt.new](https://bolt.new/), [ChainSecurity](https://www.chainsecurity.com/), and [Massive](https://www.joinmassive.com/). The Palm Olympia review discloses the reviewer’s project-side relationship.
+The external reviews are independent and were not commissioned. The standard is to share each review with the company before publication. Advance delivery is unconfirmed for [Arcanna.ai](https://arcanna.ai/), [Camunda](https://camunda.com/), [Palm Olympia](https://palmolympia.com/), [SquadStack.ai](https://www.squadstack.ai/), and [Zaperon](https://www.zaperon.com/). The collection also covers [Bolt.new](https://bolt.new/), [ChainSecurity](https://www.chainsecurity.com/), and [Massive](https://www.joinmassive.com/). The Palm Olympia review discloses the reviewer’s project-side relationship.
 
 The reviews use public pages, public repositories, and published interviews. They do not assess product quality, website analytics, page speed, paid acquisition, or internal commercial performance. Any checks of responsive styles or rendered pages are described in the relevant review. No buyer interviews, funnel data, or win and loss data were available.
 

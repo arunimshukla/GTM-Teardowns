@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="206" viewBox="0 0 600 206" role="img" aria-labelledby="title description">
   <title id="title">Findings by impact</title>
-  <desc id="description">79 findings. 29 high, 39 medium, 9 low, 2 informational.</desc>
+  <desc id="description">87 findings. 31 high, 43 medium, 11 low, 2 informational.</desc>
   <defs>
     <linearGradient id="panel" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0" stop-color="#0e1a2d"/>
@@ -13,30 +13,30 @@
     <text x="24" y="30" font-size="12" font-weight="700" letter-spacing="1.8" fill="#a9bed9">GTM TEARDOWNS</text>
     <text x="24" y="57" font-size="25" font-weight="700">Findings by impact</text>
     <rect x="449" y="29" width="127" height="30" rx="15" fill="#203753" stroke="#425b78"/>
-    <text x="512.5" y="49" font-size="15" font-weight="600" text-anchor="middle">79 findings</text>
+    <text x="512.5" y="49" font-size="15" font-weight="600" text-anchor="middle">87 findings</text>
     <g clip-path="url(#bar)">
-      <rect x="24.000" y="76" width="202.633" height="16" fill="#f47782"/>
-      <rect x="226.633" y="76" width="272.506" height="16" fill="#f4be66"/>
-      <rect x="499.139" y="76" width="62.886" height="16" fill="#64cba0"/>
-      <rect x="562.025" y="76" width="13.975" height="16" fill="#87b4ff"/>
+      <rect x="24.000" y="76" width="196.690" height="16" fill="#f47782"/>
+      <rect x="220.690" y="76" width="272.828" height="16" fill="#f4be66"/>
+      <rect x="493.517" y="76" width="69.793" height="16" fill="#64cba0"/>
+      <rect x="563.310" y="76" width="12.690" height="16" fill="#87b4ff"/>
     </g>
     <g transform="translate(24 107)">
       <rect width="270" height="35" rx="8" fill="#101f34" fill-opacity="0.65" stroke="#354e6b"/>
       <circle cx="17" cy="17.5" r="4.5" fill="#f47782"/>
       <text x="30" y="23" font-size="16">High</text>
-      <text x="254" y="24" font-size="19" font-weight="700" text-anchor="end" fill="#f47782">29</text>
+      <text x="254" y="24" font-size="19" font-weight="700" text-anchor="end" fill="#f47782">31</text>
     </g>
     <g transform="translate(306 107)">
       <rect width="270" height="35" rx="8" fill="#101f34" fill-opacity="0.65" stroke="#354e6b"/>
       <circle cx="17" cy="17.5" r="4.5" fill="#f4be66"/>
       <text x="30" y="23" font-size="16">Medium</text>
-      <text x="254" y="24" font-size="19" font-weight="700" text-anchor="end" fill="#f4be66">39</text>
+      <text x="254" y="24" font-size="19" font-weight="700" text-anchor="end" fill="#f4be66">43</text>
     </g>
     <g transform="translate(24 149)">
       <rect width="270" height="35" rx="8" fill="#101f34" fill-opacity="0.65" stroke="#354e6b"/>
       <circle cx="17" cy="17.5" r="4.5" fill="#64cba0"/>
       <text x="30" y="23" font-size="16">Low</text>
-      <text x="254" y="24" font-size="19" font-weight="700" text-anchor="end" fill="#64cba0">9</text>
+      <text x="254" y="24" font-size="19" font-weight="700" text-anchor="end" fill="#64cba0">11</text>
     </g>
     <g transform="translate(306 149)">
       <rect width="270" height="35" rx="8" fill="#101f34" fill-opacity="0.65" stroke="#354e6b"/>

@@ -11,6 +11,8 @@ ROOT = Path(__file__).resolve().parents[1]
 CHART = "assets/findings-by-impact.svg"
 # File, display name, and the reader's main takeaway.
 REVIEWS = (
+    ("Camunda.md", "Camunda",
+     "Three headline customer results do not match the figures in their sources."),
     ("SquadStack.ai.md", "SquadStack.ai",
      "A customer result changes between the case study and the facts file."),
     ("Arcanna.ai.md", "Arcanna.ai",
